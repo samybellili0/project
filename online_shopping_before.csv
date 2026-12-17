@@ -1,0 +1,31 @@
+order_id,order_date,customer_id,category,product,quantity,unit_price,total_spent,payment_method,rating
+ORD-1001,2026-01-05,CUST-13,Electronics,USB-C Hub,4.0,4500.0,18000.0,PayPal,4.0
+ORD-1002,2026-01-09,CUST-15,Electronics,USB-C Hub,3.0,4500.0,,Debit Card,3.4
+ORD-1003,2026-01-13,CUST-02,,Ceramic Mug Set,4.0,3200.0,12800.0,Debit Card,4.6
+ORD-1004,2026-01-17,CUST-14,Beauty,Face Serum,2.0,4200.0,8400.0,Credit Card,
+ORD-1005,2026-01-21,CUST-07,Home & Kitchen,Ceramic Mug Set,,3200.0,9600.0,Debit Card,4.7
+ORD-1006,2026-01-25,CUST-01,Clothing,Denim Jacket,1.0,8500.0,8500.0,,4.2
+ORD-1007,2026-01-29,CUST-12,Beauty,Face Serum,4.0,,16800.0,Credit Card,4.3
+ORD-1008,2026-02-02,CUST-14,Home & Kitchen,Air Fryer,2.0,15500.0,31000.0,PayPal,4.9
+ORD-1009,2026-02-06,CUST-08,Home & Kitchen,Air Fryer,4.0,15500.0,62000.0,PayPal,
+ORD-1010,2026-02-10,CUST-11,Clothing,Cotton Hoodie,1.0,5500.0,,Debit Card,3.5
+ORD-1011,,CUST-05,Beauty,Moisturizer Cream,3.0,3500.0,10500.0,PayPal,4.9
+ORD-1012,2026-02-18,CUST-03,Beauty,Moisturizer Cream,2.0,3500.0,7000.0,,4.0
+ORD-1013,2026-02-22,CUST-04,Clothing,Denim Jacket,1.0,8500.0,,PayPal,4.1
+ORD-1014,2026-02-26,CUST-13,Clothing,Sneakers,3.0,9800.0,29400.0,Credit Card,4.0
+ORD-1015,2026-03-02,CUST-13,,Coffee Maker,3.0,12500.0,37500.0,Apple Pay,3.8
+ORD-1016,2026-03-06,CUST-05,Clothing,Denim Jacket,4.0,8500.0,34000.0,Apple Pay,
+ORD-1017,2026-03-10,CUST-03,Sports,Running Shoes,3.0,11800.0,35400.0,Apple Pay,3.5
+ORD-1018,2026-03-14,CUST-10,Beauty,Face Serum,,4200.0,4200.0,Apple Pay,4.6
+ORD-1019,2026-03-18,CUST-07,Clothing,Cotton Hoodie,3.0,5500.0,16500.0,Debit Card,4.6
+ORD-1020,2026-03-22,CUST-02,Clothing,Cotton Hoodie,3.0,,16500.0,Credit Card,3.5
+ORD-1021,2026-03-26,CUST-09,Clothing,Denim Jacket,3.0,8500.0,25500.0,,4.0
+ORD-1022,2026-03-30,CUST-09,Electronics,USB-C Hub,4.0,4500.0,18000.0,Debit Card,
+ORD-1023,2026-04-03,CUST-01,Electronics,USB-C Hub,3.0,4500.0,,Debit Card,3.7
+ORD-1024,2026-04-07,CUST-07,Sports,Resistance Bands,2.0,2500.0,5000.0,PayPal,3.6
+ORD-1025,2026-04-11,CUST-01,,Sunscreen SPF 50,4.0,2400.0,9600.0,Apple Pay,3.6
+ORD-1026,,CUST-10,Beauty,Face Serum,2.0,4200.0,8400.0,PayPal,3.7
+ORD-1027,2026-04-19,CUST-10,Electronics,USB-C Hub,3.0,4500.0,13500.0,Apple Pay,
+ORD-1028,2026-04-23,CUST-03,Clothing,Denim Jacket,2.0,,17000.0,PayPal,4.7
+ORD-1029,2026-04-27,CUST-11,Sports,Resistance Bands,1.0,2500.0,2500.0,,3.4
+ORD-1030,2026-05-01,CUST-08,Home & Kitchen,Air Fryer,2.0,15500.0,31000.0,Apple Pay,3.5
